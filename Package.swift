@@ -14,8 +14,8 @@ let package = Package(
         .library(name: "ScrumskipperApp", type: .dynamic, targets: ["Scrumskipper"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.5.23"),
-        .package(url: "https://source.skip.tools/skip-ui.git", from: "1.29.3")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.5.23"),
+        .package(url: "https://github.com/skiptools/skip-ui.git", from: "1.29.3")
     ],
     targets: [
         .target(name: "Scrumskipper", dependencies: [.product(name: "SkipUI", package: "skip-ui")], resources: [.process("Resources")], plugins: [.plugin(name: "skipstone", package: "skip")]),
